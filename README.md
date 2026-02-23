@@ -2,8 +2,8 @@
 
 ## Developed By
 
-1. Hassan – RRN: 23XXXXXXXX
-2. Teammate Name – RRN: 23XXXXXXXX
+1. Hassan – RRN:230081601019
+2. Mohamed Afrith – RRN:230081601032
 
 ## Subject
 Software Development Lab
